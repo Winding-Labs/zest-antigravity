@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "repo": "Winding-Labs/zest-antigravity",
+  "assets": {
+    "darwin-arm64": {
+      "compressed_size": 24104602,
+      "file": "zest-antigravity-darwin-arm64.gz",
+      "sha256": "849a82a07861a7ad701f6511324e4e634167937ccef40bbb0f7a51fa3bb2c3ce",
+      "size": 64981730
+    },
+    "darwin-x64": {
+      "compressed_size": 26640928,
+      "file": "zest-antigravity-darwin-x64.gz",
+      "sha256": "51bd76b2887c3f3d753998bd50de0b6dad64631387f422ae78f3bf6792377871",
+      "size": 70697040
+    },
+    "linux-arm64": {
+      "compressed_size": 35733291,
+      "file": "zest-antigravity-linux-arm64.gz",
+      "sha256": "7c64bb14dea416398edb82fb58ebe02f2cb442e02ef2d1f78daf43420ac135cf",
+      "size": 95201424
+    },
+    "linux-x64": {
+      "compressed_size": 35670318,
+      "file": "zest-antigravity-linux-x64.gz",
+      "sha256": "722c6d00c7b1709c8b3befdb2ad76c6150b21c919072fdee12de6d74ca5f5ca4",
+      "size": 95160448
+    },
+    "win-x64": {
+      "compressed_size": 38139266,
+      "file": "zest-antigravity-win-x64.exe.zip",
+      "sha256": "19d056567d3cc1dd207ac241d81316e67a5b19021aeb8623013471a632a69a64",
+      "size": 99282944
+    }
+  }
+}

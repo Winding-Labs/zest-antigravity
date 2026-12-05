@@ -1,0 +1,13 @@
+{
+  "name": "zest",
+  "displayName": "Zest",
+  "description": "Zest for Antigravity — your Antigravity sessions in Zest: standups, token use and how you work across every AI tool.",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Zest",
+    "url": "https://meetzest.com"
+  },
+  "homepage": "https://meetzest.com/docs/plugins/antigravity/",
+  "repository": "https://github.com/Winding-Labs/zest-antigravity"
+}

@@ -1,0 +1,8 @@
+{
+  "zest": {
+    "SessionStart": [
+      { "type": "command", "command": "./bin/zest-antigravity hook SessionStart", "timeout": 10 }
+    ],
+    "Stop": [{ "type": "command", "command": "./bin/zest-antigravity hook Stop", "timeout": 10 }]
+  }
+}
