@@ -41,8 +41,8 @@ session that started it.
 | `/zest-disable` | Pause uploading (sessions keep queuing locally) |
 | `/zest-workspace` | View or switch workspace |
 | `/zest-privacy` | View or configure redaction |
-| `/zest-ignore` | Stop tracking the current folder |
-| `/zest-unignore` | Resume tracking the current folder |
+| `/zest-ignore` | Stop tracking the current folder in every agent on this computer, and delete the sessions Zest has from it within about an hour, for good |
+| `/zest-unignore` | Track the current folder again in every agent on this computer; within the hour, its sessions are kept |
 
 ## Update
 

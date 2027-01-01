@@ -1,6 +1,6 @@
 ---
 name: zest-unignore
-description: Lets Zest read sessions in the current folder again. Use only when the user runs /zest-unignore.
+description: Lets Zest track the current folder again in every agent on this computer. Use only when the user runs /zest-unignore.
 ---
 
 Run this shell command once, from the current folder, and wait for it to finish:

@@ -1,6 +1,6 @@
 ---
 name: zest-ignore
-description: Stops Zest reading sessions in the current folder. Use only when the user runs /zest-ignore.
+description: Stops Zest tracking the current folder in every agent on this computer, and deletes the sessions it already has from it within about an hour, for good. Use only when the user runs /zest-ignore.
 ---
 
 Run this shell command once, from the current folder, and wait for it to finish:
